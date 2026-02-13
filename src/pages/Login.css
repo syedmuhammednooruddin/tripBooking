@@ -1,0 +1,423 @@
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url('https://images.unsplash.com/photo-1436491865332-7a61a109c0f2?q=80&w=2070&auto=format&fit=crop');
+    /* Fallback or direct reference */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    padding: 95px 20px 20px;
+    /* 75px header + 20px base padding */
+    font-family: 'Outfit', sans-serif;
+}
+
+.login-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at center, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.7) 100%);
+    z-index: 1;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    z-index: 2;
+    animation: slideUp 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.signup-container {
+    max-width: 500px;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.login-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 24px 28px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    color: white;
+}
+
+.signup-container .login-card {
+    padding: 20px 24px;
+}
+
+.login-logo-circle {
+    width: 56px;
+    height: 56px;
+    background: linear-gradient(135deg, var(--primary-color, #8B45FF), var(--accent-color, #3FBAEB));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    font-size: 26px;
+    box-shadow: 0 10px 20px rgba(139, 69, 255, 0.3);
+}
+
+.login-title {
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 4px;
+    background: linear-gradient(to right, #fff, #ccc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.login-subtitle {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 30px;
+}
+
+.signup-container .login-logo-circle {
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.signup-container .login-title {
+    font-size: 22px;
+}
+
+.signup-container .login-subtitle {
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.signup-container .login-form {
+    gap: 12px;
+}
+
+.login-error {
+    background: rgba(255, 69, 147, 0.15);
+    border-left: 4px solid #FF4593;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.error-text {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.input-group {
+    position: relative;
+    width: 100%;
+}
+
+.input-field {
+    position: relative;
+    height: 52px;
+    width: 100%;
+}
+
+.signup-container .input-field {
+    height: 46px;
+}
+
+.input-field input {
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 0 16px 0 45px;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-field input:focus {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--primary-color, #8B45FF);
+    box-shadow: 0 0 0 4px rgba(139, 69, 255, 0.1);
+}
+
+.input-field label {
+    position: absolute;
+    left: 45px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.5);
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.input-field input:focus~label,
+.input-field input:not(:placeholder-shown)~label {
+    top: 0;
+    left: 12px;
+    font-size: 12px;
+    background: #8B45FF;
+    padding: 2px 8px;
+    border-radius: 4px;
+    color: white;
+    transform: translateY(-50%);
+}
+
+.input-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    opacity: 0.6;
+}
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    margin-top: -10px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.forgot-password {
+    color: var(--accent-color, #3FBAEB);
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.login-btn {
+    width: 100%;
+    height: 50px;
+    background: linear-gradient(90deg, #8B45FF, #3FBAEB);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 8px;
+    box-sizing: border-box;
+}
+
+.login-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(139, 69, 255, 0.4);
+}
+
+.login-footer {
+    margin-top: 30px;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.signup-link {
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 2px solid var(--primary-color, #8B45FF);
+}
+
+.demo-credentials-badge {
+    position: relative;
+    display: inline-block;
+    margin-top: 25px;
+    padding: 6px 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 100px;
+    font-size: 12px;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.demo-credentials-badge:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.badge-tooltip {
+    position: absolute;
+    bottom: 120%;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    background: #1a1a1a;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 12px;
+    width: 200px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    text-align: left;
+}
+
+.demo-credentials-badge:hover .badge-tooltip {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+.spinner {
+    width: 24px;
+    height: 24px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.4s ease-out;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    font-size: 18px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    z-index: 3;
+}
+
+.password-toggle:hover {
+    color: white;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.input-field input {
+    padding: 0 45px 0 45px;
+    /* Updated right padding for toggle button */
+}
+
+/* Role Selection Styles */
+.role-selection {
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+.role-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 12px;
+}
+
+.role-options {
+    display: flex;
+    gap: 12px;
+}
+
+.role-option {
+    flex: 1;
+    position: relative;
+    cursor: pointer;
+}
+
+.role-option input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.option-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.option-icon {
+    font-size: 24px;
+    margin-bottom: 4px;
+    transition: transform 0.3s ease;
+}
+
+.option-text {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.role-option:hover .option-content {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.role-option:hover .option-icon {
+    transform: scale(1.1);
+}
+
+.role-option.active .option-content {
+    background: rgba(139, 69, 255, 0.2);
+    border-color: #8B45FF;
+    box-shadow: 0 0 15px rgba(139, 69, 255, 0.3);
+}
+
+.role-option.active .option-text {
+    color: #8B45FF;
+}

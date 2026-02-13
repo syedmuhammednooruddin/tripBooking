@@ -1,0 +1,31 @@
+DESTINATION IMAGE REPORT
+========================
+
+NAME: Bali Paradise
+IMAGE: https://via.placeholder.com/600x400/8B45FF/FFFFFF?text=Bali+Paradise
+BACKDROP: https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1920&h=1080&fit=crop
+------------------------
+NAME: Paris Romance
+IMAGE: https://via.placeholder.com/600x400/FF4593/FFFFFF?text=Paris+Romance
+BACKDROP: https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1920&h=1080&fit=crop
+------------------------
+NAME: Tokyo Nights
+IMAGE: https://via.placeholder.com/600x400/3FBAEB/FFFFFF?text=Tokyo+Nights
+BACKDROP: https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1920&h=1080&fit=crop
+------------------------
+NAME: Santorini Dreams
+IMAGE: https://via.placeholder.com/600x400/8B45FF/FFFFFF?text=Santorini+Dreams
+BACKDROP: https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1920&h=1080&fit=crop
+------------------------
+NAME: Maldives Luxury
+IMAGE: https://via.placeholder.com/600x400/FF4593/FFFFFF?text=Maldives+Luxury
+BACKDROP: https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&h=1080&fit=crop
+------------------------
+NAME: Dubai Extravaganza
+IMAGE: https://via.placeholder.com/600x400/3FBAEB/FFFFFF?text=Dubai+Extravaganza
+BACKDROP: https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1920&h=1080&fit=crop
+------------------------
+NAME: Marina Beach
+IMAGE: https://m.media-amazon.com/images/I/61nLlyg9fKL._AC_UF894,1000_QL80_.jpg
+BACKDROP: https://www.theleela.com/prod/content/assets/aio-banner/dekstop/Marina-Beach.jpg?VersionId=y32Q9uNdZNLT9UEnvD9oUZOdTSE9la_V
+------------------------

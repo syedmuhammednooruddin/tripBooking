@@ -1,0 +1,87 @@
+.payment-plans {
+    margin: 20px 0;
+}
+
+.payment-plan {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.payment-plan.card-active {
+    border-color: #8B45FF;
+    background: rgba(139, 69, 255, 0.05);
+    box-shadow: 0 0 30px rgba(139, 69, 255, 0.15);
+    transform: scale(1.02);
+}
+
+.plan-badge {
+    display: inline-block;
+    background: #8B45FF;
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 4px 12px;
+    border-radius: 100px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.plan-name {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.plan-price {
+    margin-bottom: 25px;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+}
+
+.plan-price .currency {
+    font-size: 20px;
+    font-weight: 600;
+    opacity: 0.8;
+}
+
+.plan-price .amount {
+    font-size: 48px;
+    font-weight: 800;
+}
+
+.plan-price .period {
+    font-size: 14px;
+    opacity: 0.6;
+    margin-left: 5px;
+}
+
+.plan-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px;
+    text-align: left;
+}
+
+.plan-features li {
+    margin-bottom: 12px;
+    font-size: 15px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.plan-features li span {
+    color: #3FBAEB;
+    font-weight: bold;
+}
+
+.payment-disclaimer {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.4);
+    margin-top: 20px;
+}
